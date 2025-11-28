@@ -1,0 +1,13 @@
+{
+  "buildCommand": "bun run build",
+  "devCommand": "bun run dev",
+  "installCommand": "bun install",
+  "framework": "nextjs",
+  "outputDirectory": ".next",
+  "env": {
+    "COSMIC_BUCKET_SLUG": "@cosmic_bucket_slug",
+    "COSMIC_READ_KEY": "@cosmic_read_key",
+    "COSMIC_WRITE_KEY": "@cosmic_write_key",
+    "JWT_SECRET": "@jwt_secret"
+  }
+}
